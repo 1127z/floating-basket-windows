@@ -1,0 +1,17 @@
+# .NET build output
+bin/
+obj/
+publish/
+
+# Visual Studio and user settings
+.vs/
+*.user
+*.suo
+
+# Test output and logs
+TestResults/
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
